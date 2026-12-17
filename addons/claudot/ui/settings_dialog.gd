@@ -70,34 +70,36 @@ const CLAUDE_MODELS = [
 
 const CODEX_MODELS = [
 	{"id": "gpt-6.2-sol", "label": "GPT-6.2 Sol  —  recommended"},
-	{"id": "gpt-6.2-astra", "label": "GPT-6.2 Astra  —  most capable"},
+	{"id": "gpt-6.3-astra", "label": "GPT-6.3 Astra  —  most capable"},
 	{"id": "gpt-6.1-terra", "label": "GPT-6.1 Terra  —  balanced"},
 	{"id": "gpt-6-luna", "label": "GPT-6 Luna  —  fast + affordable"},
+	{"id": "gpt-6.2-astra", "label": "GPT-6.2 Astra"},
 	{"id": "gpt-6.1-sol", "label": "GPT-6.1 Sol"},
 	{"id": "gpt-6-astra", "label": "GPT-6 Astra"},
 ]
 
+# gpt-5 and o3 were shut down by OpenAI on 2026-12-11. gpt-4.1 shuts down
+# 2027-01-14 and gpt-5.1 on 2027-04-01 — drop them then.
 const OPENAI_MODELS = [
 	{"id": "gpt-6.2-sol", "label": "GPT-6.2 Sol  —  recommended"},
-	{"id": "gpt-6.2-astra", "label": "GPT-6.2 Astra  —  most capable"},
+	{"id": "gpt-6.3-astra", "label": "GPT-6.3 Astra  —  most capable"},
 	{"id": "gpt-6.1-terra", "label": "GPT-6.1 Terra  —  balanced"},
 	{"id": "gpt-6-luna", "label": "GPT-6 Luna  —  fast + affordable"},
+	{"id": "gpt-6.2-astra", "label": "GPT-6.2 Astra"},
 	{"id": "gpt-6.1-sol", "label": "GPT-6.1 Sol"},
 	{"id": "gpt-6-astra", "label": "GPT-6 Astra"},
 	{"id": "gpt-5.1", "label": "GPT-5.1"},
-	{"id": "gpt-5", "label": "GPT-5"},
 	{"id": "gpt-4.1", "label": "GPT-4.1"},
-	{"id": "o3", "label": "o3"},
 ]
 
-# Curated picks from OpenRouter's most-used models (November 2026). "Fetch all"
+# Curated picks from OpenRouter's most-used models (December 2026). "Fetch all"
 # extends the dropdown with the full live catalog from OPENROUTER_MODELS_URL.
 const OPENROUTER_MODELS = [
 	{"id": "anthropic/claude-sonnet-5.5", "label": "Claude Sonnet 5.5  —  recommended"},
 	{"id": "anthropic/claude-opus-5.5", "label": "Claude Opus 5.5"},
 	{"id": "anthropic/claude-haiku-5.5", "label": "Claude Haiku 5.5  —  cheap + fast"},
 	{"id": "anthropic/claude-fable-5.2", "label": "Claude Fable 5.2"},
-	{"id": "openai/gpt-6.2-astra", "label": "GPT-6.2 Astra"},
+	{"id": "openai/gpt-6.3-astra", "label": "GPT-6.3 Astra"},
 	{"id": "openai/gpt-6.2-sol", "label": "GPT-6.2 Sol"},
 	{"id": "openai/gpt-6.1-terra", "label": "GPT-6.1 Terra"},
 	{"id": "openai/gpt-6-luna", "label": "GPT-6 Luna"},
